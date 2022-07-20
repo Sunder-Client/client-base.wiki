@@ -62,8 +62,7 @@ This is an example of a very simple old verus bhop (i dont know if this bypasses
 ```js
 const script = createScript({
     name: "Funny old verus bhop",
-    authors: ["aesthetical"],
-    description: "a slow, but working old verus bhop"
+    authors: ["aesthetical"]
 });
 
 const MotionUtil = Java.type("wtf.base.client.util.player.motion.MotionUtil");
